@@ -21,7 +21,7 @@ import io.microsphere.alibaba.sentinel.common.SentinelPluginRepository;
 import io.microsphere.alibaba.sentinel.common.SentinelPluginRepositoryTest;
 
 /**
- * JMXSentinelPluginRepository
+ * {@link JMXSentinelPluginRepository} Test
  *
  * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see JMXSentinelPluginRepository

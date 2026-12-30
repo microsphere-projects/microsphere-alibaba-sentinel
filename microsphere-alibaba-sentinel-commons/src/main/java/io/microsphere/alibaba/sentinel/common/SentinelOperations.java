@@ -60,7 +60,7 @@ import static io.microsphere.util.ExceptionUtils.throwTarget;
  *     </li>
  * </ul>
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @since 1.0.0
  */
 public interface SentinelOperations {
@@ -199,10 +199,11 @@ public interface SentinelOperations {
      * @param contextName    the name of the context
      * @param origin         the origin of the execution
      * @param callback       the callback to be executed
-     * @param throwableClass the sub-class of the {@link Throwable}
+     * @param throwableClass the type of the {@link Throwable} to be thrown
      * @param <R>            the type of result
-     * @param <TR>           the sub-class of the {@link Throwable}
-     * @throws Throwable any error caused by the execution of the callback
+     * @param <TR>           the type of the {@link Throwable} to be thrown
+     * @return the result of the callback execution
+     * @throws TR any error caused by the execution of the callback
      */
     default <R, TR extends Throwable> R call(@Nonnull String resourceName, @Nullable String contextName, @Nullable String origin,
                                              @Nonnull ThrowableFunction<SentinelContext, R> callback, Class<TR> throwableClass) throws TR {

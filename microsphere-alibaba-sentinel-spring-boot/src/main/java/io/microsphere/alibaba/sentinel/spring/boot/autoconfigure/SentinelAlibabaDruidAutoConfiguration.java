@@ -45,7 +45,7 @@ import static io.microsphere.alibaba.sentinel.alibaba.druid.SentinelAlibabaDruid
 })
 @AutoConfigureAfter(name = {
         "com.alibaba.cloud.sentinel.custom.SentinelAutoConfiguration",                          // Spring Cloud Alibaba Sentinel
-        "io.microsphere.alibaba.druid.spring.boot.autoconfigure.AlibabaDruidAutoConfiguration"  // Microsphere Alibaba Sentinel Spring Boot x Alibaba Druid
+        "io.microsphere.alibaba.druid.spring.boot.autoconfigure.AlibabaDruidAutoConfiguration"  // Microsphere Alibaba Druid Spring Boot
 })
 @Import(value = {
         SentinelAlibabaDruidAutoConfiguration.Config.class

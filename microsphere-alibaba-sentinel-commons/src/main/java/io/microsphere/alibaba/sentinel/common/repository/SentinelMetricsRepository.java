@@ -30,7 +30,6 @@ import io.microsphere.annotation.Nullable;
 import io.microsphere.lang.function.ThrowableFunction;
 import io.microsphere.logging.Logger;
 
-import java.util.Collections;
 import java.util.LinkedList;
 import java.util.List;
 import java.util.Map;
@@ -46,6 +45,7 @@ import static io.microsphere.collection.MapUtils.newTreeMap;
 import static io.microsphere.lang.function.ThrowableFunction.execute;
 import static io.microsphere.logging.LoggerFactory.getLogger;
 import static io.microsphere.util.ObjectUtils.defaultIfNull;
+import static java.util.Collections.emptyList;
 import static java.util.Collections.emptyMap;
 import static java.util.Collections.unmodifiableMap;
 
@@ -117,7 +117,7 @@ public class SentinelMetricsRepository implements DefaultNodeEntryCallback {
     @Nonnull
     public List<MetricNode> findMetricNodes(long beginTimeMs, int recommendLines) {
         return findMetricNodes(metricSearcher -> metricSearcher.find(beginTimeMs, recommendLines),
-                Collections::emptyList);
+                () -> emptyList());
     }
 
     /**
@@ -143,7 +143,7 @@ public class SentinelMetricsRepository implements DefaultNodeEntryCallback {
     @Nonnull
     public List<MetricNode> findMetricNodes(long beginTimeMs, long endTimeMs, String resource) {
         return findMetricNodes(metricSearcher ->
-                metricSearcher.findByTimeAndResource(beginTimeMs, endTimeMs, resource), Collections::emptyList);
+                metricSearcher.findByTimeAndResource(beginTimeMs, endTimeMs, resource), () -> emptyList());
     }
 
     /**

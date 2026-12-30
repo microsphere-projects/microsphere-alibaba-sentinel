@@ -32,7 +32,7 @@ import static java.util.Collections.unmodifiableMap;
 /**
  * The context of Sentinel
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @since 1.0.0
  */
 public class SentinelContext {
@@ -133,7 +133,7 @@ public class SentinelContext {
     }
 
     /**
-     * Set the result of the execution.
+     * Get the result of the execution.
      *
      * @return <code>null</code> if the target callback does not return value or is failed
      */
@@ -145,7 +145,7 @@ public class SentinelContext {
     /**
      * Set the failure of the execution.
      *
-     * @param failure
+     * @param failure the failure of the execution
      * @return {@link SentinelContext}
      */
     public SentinelContext setFailure(Throwable failure) {
@@ -154,7 +154,7 @@ public class SentinelContext {
     }
 
     /**
-     * Set the failure of the execution.
+     * Get the failure of the execution.
      *
      * @return <code>null</code> if the target callback executes successfully
      */
@@ -292,7 +292,7 @@ public class SentinelContext {
     /**
      * Set the current {@link SentinelContext}
      *
-     * @param context the {@link SentinelContext} , must not be <code>null</code>
+     * @param context the {@link SentinelContext}, may be <code>null</code>
      */
     public static void setContext(@Nullable SentinelContext context) {
         contextHolder.set(context);
@@ -323,8 +323,8 @@ public class SentinelContext {
      * Do something in the current {@link SentinelContext}
      *
      * @param contextConsumer the {@link Consumer} of {@link SentinelContext}, must not be <code>null</code>
-     * @param forRemoval      if <code>true</code>, remove the current {@link SentinelContext} after the contextConsumer
-     *                        execution.
+     * @param forRemoval      if <code>true</code>, remove the current {@link SentinelContext} before the
+     *                        contextConsumer execution.
      */
     public static void doInContext(@Nonnull Consumer<SentinelContext> contextConsumer, boolean forRemoval) {
         SentinelContext context = forRemoval ? removeContext() : getContext();
