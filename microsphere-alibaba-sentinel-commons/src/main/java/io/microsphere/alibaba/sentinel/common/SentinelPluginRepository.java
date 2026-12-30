@@ -67,7 +67,7 @@ public interface SentinelPluginRepository {
     /**
      * Get all installed {@link SentinelPlugin Sentinel Plugins}
      *
-     * @return the {@link SentinelPlugin Sentinel Plugins} never be null
+     * @return the installed {@link SentinelPlugin Sentinel Plugins}, never <code>null</code>
      */
     @Nonnull
     Collection<SentinelPlugin> getAll();
@@ -84,11 +84,11 @@ public interface SentinelPluginRepository {
     }
 
     /**
-     * Uninstall the {@link SentinelPlugin}
+     * Uninstall the {@link SentinelPlugin} by its name
      *
      * @param pluginName the name of {@link SentinelPlugin} to be uninstalled
      * @return if the {@link SentinelPlugin} is uninstalled by its name, return <code>true</code>, or <code>false</code>
-     * @throws NullPointerException if the <code>the</code> is null
+     * @throws NullPointerException if the <code>pluginName</code> is null
      */
     boolean uninstall(String pluginName) throws NullPointerException;
 

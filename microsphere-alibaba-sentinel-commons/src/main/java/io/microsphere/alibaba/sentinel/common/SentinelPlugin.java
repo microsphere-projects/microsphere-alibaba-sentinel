@@ -37,16 +37,16 @@ import static io.microsphere.util.ShutdownHookUtils.addShutdownHookCallback;
 public interface SentinelPlugin {
 
     /**
-     * Is auto installed this {@link SentinelPlugin Sentinel Plugin}?
+     * Is this {@link SentinelPlugin Sentinel Plugin} auto-installed?
      *
-     * @return If auto installed, return <code>true</code>
+     * @return If auto-installed, return <code>true</code>
      */
     boolean isAutoInstalled();
 
     /**
      * Determine whether the plugin is enabled
      *
-     * @return if enabled , return {@code true} , else return {@code false}
+     * @return <code>true</code> if enabled, otherwise <code>false</code>
      */
     default boolean isEnabled() {
         return isPluginEnabled(getName());
@@ -55,7 +55,7 @@ public interface SentinelPlugin {
     /**
      * Set the plugin enabled or not
      *
-     * @param enabled
+     * @param enabled whether the plugin is enabled
      */
     void setEnabled(boolean enabled);
 

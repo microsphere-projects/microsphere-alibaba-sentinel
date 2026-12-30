@@ -18,7 +18,7 @@
 package io.microsphere.alibaba.sentinel.common;
 
 /**
- * {@link SimpleSentinelPluginRepository}
+ * {@link SimpleSentinelPluginRepository} Test
  *
  * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see SimpleSentinelPluginRepository

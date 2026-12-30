@@ -162,9 +162,9 @@ public abstract class AbstractSentinelPlugin implements SentinelPlugin {
     }
 
     /**
-     * Is auto installed this {@link SentinelPlugin Sentinel Plugin}?
+     * Is this {@link SentinelPlugin Sentinel Plugin} auto-installed?
      *
-     * @return If auto installed, return <code>true</code>
+     * @return If auto-installed, return <code>true</code>
      */
     public boolean isAutoInstalled() {
         return this.autoInstalled;

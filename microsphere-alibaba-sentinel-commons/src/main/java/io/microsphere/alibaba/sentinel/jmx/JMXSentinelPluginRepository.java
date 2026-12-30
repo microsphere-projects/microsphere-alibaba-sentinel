@@ -91,7 +91,7 @@ public class JMXSentinelPluginRepository implements SentinelPluginRepository, Pr
     @Override
     public boolean uninstall(String pluginName) throws NullPointerException {
         if (pluginName == null) {
-            throw new NullPointerException("The 'pluginName' must be not null");
+            throw new NullPointerException("The 'pluginName' must not be null");
         }
         return doInMBeanServer(pluginName, (mBeanServer, objectName) -> {
             if (mBeanServer.isRegistered(objectName)) {
@@ -132,15 +132,15 @@ public class JMXSentinelPluginRepository implements SentinelPluginRepository, Pr
         });
     }
 
-    static ObjectName newObjectName(String plugName) throws Exception {
-        String name = format(OBJECT_NAME_PATTERN, plugName);
+    static ObjectName newObjectName(String pluginName) throws Exception {
+        String name = format(OBJECT_NAME_PATTERN, pluginName);
         return new ObjectName(name);
     }
 
-    protected <R> R doInMBeanServer(String plugName, ThrowableBiFunction<MBeanServer, ObjectName, R> consumer) {
+    protected <R> R doInMBeanServer(String pluginName, ThrowableBiFunction<MBeanServer, ObjectName, R> consumer) {
         MBeanServer mBeanServer = getPlatformMBeanServer();
         return execute(() -> {
-            ObjectName objectName = newObjectName(plugName);
+            ObjectName objectName = newObjectName(pluginName);
             R result = null;
             synchronized (delegate) {
                 result = consumer.apply(mBeanServer, objectName);

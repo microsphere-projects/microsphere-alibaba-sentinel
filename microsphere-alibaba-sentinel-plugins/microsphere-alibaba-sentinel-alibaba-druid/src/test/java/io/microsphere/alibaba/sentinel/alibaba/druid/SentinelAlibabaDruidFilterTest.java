@@ -32,7 +32,7 @@ import static io.microsphere.alibaba.sentinel.common.util.SentinelUtils.resetCon
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 /**
- * {@link SentinelAlibabaDruidFilter} Testt
+ * {@link SentinelAlibabaDruidFilter} Test
  *
  * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see SentinelAlibabaDruidFilter

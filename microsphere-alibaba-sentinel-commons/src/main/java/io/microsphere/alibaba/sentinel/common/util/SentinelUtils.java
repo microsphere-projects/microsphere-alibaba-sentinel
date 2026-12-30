@@ -29,9 +29,7 @@ import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 import java.util.Map;
 import java.util.StringJoiner;
-import java.util.concurrent.Executors;
 import java.util.concurrent.ScheduledExecutorService;
-import java.util.concurrent.ThreadFactory;
 
 import static com.alibaba.csp.sentinel.config.SentinelConfig.getAppName;
 import static com.alibaba.csp.sentinel.node.metric.MetricWriter.METRIC_BASE_DIR;
@@ -57,7 +55,7 @@ import static java.util.concurrent.Executors.newSingleThreadScheduledExecutor;
 /**
  * Alibaba Sentinel Utilities Class
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @since 1.0.0
  */
 public abstract class SentinelUtils {
@@ -139,8 +137,8 @@ public abstract class SentinelUtils {
      * The default is enabled when the property is absent.
      *
      * @param pluginName the name of plugin
-     * @return the <code>true</code> as default, otherwise set the Java System Property to be "false" , is like
-     * "microsphere.sentinel.${pluginName}.enabled" = "false"
+     * @return <code>true</code> by default, or <code>false</code> when the Java System Property (for example,
+     * "microsphere.sentinel.${pluginName}.enabled" = "false") is set to "false"
      */
     public static final boolean isPluginEnabled(String pluginName) {
         String propertyName = getPluginEnabledPropertyName(pluginName);
@@ -183,8 +181,8 @@ public abstract class SentinelUtils {
     /**
      * Get the Sentinel Metrics Task {@link ScheduledExecutorService Executor}
      *
-     * @return {@link Executors#newSingleThreadScheduledExecutor(ThreadFactory) new a single ScheduledExecutorService}
-     * if can't be {@link #findSentinelMetricsTaskExecutor() found}
+     * @return a new single-threaded {@link ScheduledExecutorService} if {@link #findSentinelMetricsTaskExecutor()}
+     * cannot find one
      * @see #findSentinelMetricsTaskExecutor()
      */
     @Nonnull

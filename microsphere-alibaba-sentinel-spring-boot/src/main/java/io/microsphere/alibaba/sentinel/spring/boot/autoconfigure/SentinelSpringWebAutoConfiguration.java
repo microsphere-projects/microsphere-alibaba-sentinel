@@ -33,7 +33,7 @@ import static org.springframework.boot.autoconfigure.condition.ConditionalOnWebA
 /**
  * The Spring Boot Auto-Configuration class of Alibaba Sentinel x Spring Web
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see com.alibaba.cloud.sentinel.custom.SentinelAutoConfiguration
  * @see org.springframework.boot.autoconfigure.web.servlet.WebMvcAutoConfiguration
  * @see org.springframework.boot.webmvc.autoconfigure.WebMvcAutoConfiguration
