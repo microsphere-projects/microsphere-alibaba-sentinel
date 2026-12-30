@@ -46,13 +46,13 @@ import static io.microsphere.alibaba.sentinel.mybatis.SentinelMyBatisConstants.E
 @ConditionalOnProperty(name = ENABLED_PROPERTY_NAME, matchIfMissing = true)
 @ConditionalOnClass(name = {
         "io.microsphere.mybatis.spring.annotation.EnableMyBatisExtension",                // Microsphere MyBatis Spring
-        "io.microsphere.alibaba.sentinel.mybatis.executor.SentinelMyBatisExecutorFilter"  // Microsphere Alibaba Sentinel x Mybatis
+        "io.microsphere.alibaba.sentinel.mybatis.executor.SentinelMyBatisExecutorFilter"  // Microsphere Alibaba Sentinel x MyBatis
 })
 @AutoConfigureAfter(name = {
         "com.alibaba.cloud.sentinel.custom.SentinelAutoConfiguration",                    // Spring Cloud Alibaba Sentinel
         "org.mybatis.spring.boot.autoconfigure.MybatisAutoConfiguration",                 // MyBatis Spring Boot
         "com.baomidou.mybatisplus.autoconfigure.MybatisPlusAutoConfiguration",            // MyBatis Plus Spring Boot
-        "io.microsphere.mybatis.spring.boot.autoconfigure.MyBatisAutoConfiguration"       // Microsphere Alibaba Sentinel Spring Boot x Mybatis
+        "io.microsphere.mybatis.spring.boot.autoconfigure.MyBatisAutoConfiguration"       // Microsphere MyBatis Spring Boot
 })
 @Import(value = {
         SentinelMyBatisAutoConfiguration.Config.class

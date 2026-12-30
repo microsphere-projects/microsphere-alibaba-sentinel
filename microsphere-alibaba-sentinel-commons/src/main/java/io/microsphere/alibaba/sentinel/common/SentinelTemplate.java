@@ -33,7 +33,7 @@ import static io.microsphere.logging.LoggerFactory.getLogger;
 import static io.microsphere.util.StringUtils.isBlank;
 
 /**
- * The default class of {@link SentinelOperations}
+ * The default implementation of {@link SentinelOperations}
  *
  * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see SentinelOperations

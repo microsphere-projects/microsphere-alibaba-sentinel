@@ -38,7 +38,7 @@ import static io.microsphere.alibaba.sentinel.common.SentinelPlugin.install;
 /**
  * Sentinel x Alibaba Druid {@link Filter}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Filter
  * @see FilterAdapter
  * @since 1.0.0

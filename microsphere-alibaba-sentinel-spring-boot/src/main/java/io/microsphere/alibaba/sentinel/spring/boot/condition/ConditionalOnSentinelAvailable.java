@@ -31,7 +31,7 @@ import static java.lang.annotation.RetentionPolicy.RUNTIME;
  * Indicates that a component is eligible for registration when Alibaba Sentinel is available.
  * <p>
  * This annotation combines {@link ConditionalOnSentinelEnabled @ConditionalOnSentinelEnabled} and
- * {@link ConditionalOnClass @ConditionalOnClass(name = {"com.alibaba.csp.sentinel.SphU" ,
+ * {@link ConditionalOnClass @ConditionalOnClass(name = {"com.alibaba.csp.sentinel.SphU",
  * "io.microsphere.alibaba.sentinel.common.SentinelPlugin"})}, meaning the annotated component will be registered
  * only if Sentinel is explicitly enabled and the Sentinel core classes are present on the classpath.
  * </p>
@@ -45,7 +45,7 @@ import static java.lang.annotation.RetentionPolicy.RUNTIME;
  * }
  * }</pre>
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see SentinelRedisAutoConfiguration
  * @since 1.0.0
  */

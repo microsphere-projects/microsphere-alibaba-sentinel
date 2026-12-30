@@ -32,7 +32,7 @@ import static io.microsphere.annotation.ConfigurationProperty.SYSTEM_PROPERTIES_
  */
 public interface SentinelConstants {
 
-    /***
+    /**
      * The Flow Data ID pattern
      */
     String FLOW_DATA_ID_PATTERN = "{}-flow-rules";
