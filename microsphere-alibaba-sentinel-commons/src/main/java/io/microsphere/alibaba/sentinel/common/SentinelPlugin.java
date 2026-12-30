@@ -88,15 +88,15 @@ public interface SentinelPlugin {
     String getOrigin();
 
     /**
-     * The resource that Sentinel Plugin belongs to
+     * The resource type that Sentinel Plugin belongs to
      *
-     * @return the resource that Sentinel Plugin belongs to
+     * @return the resource type that Sentinel Plugin belongs to
      * @see ResourceTypeConstants
      */
     int getResourceType();
 
     /**
-     * The traffic that Sentinel Plugin belongs to
+     * The traffic type that Sentinel Plugin belongs to
      *
      * @return non-null
      */

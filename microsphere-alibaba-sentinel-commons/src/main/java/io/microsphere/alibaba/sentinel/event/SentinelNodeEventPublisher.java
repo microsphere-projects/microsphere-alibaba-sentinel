@@ -57,7 +57,7 @@ public class SentinelNodeEventPublisher implements DefaultNodeEntryCallback {
     private final EventDispatcher eventDispatcher;
 
     /**
-     * Processed the mapping between Sentinel resource name and {@link ClusterNode}
+     * The mapping between Sentinel resource name and {@link ClusterNode} that has been processed
      */
     private final ConcurrentMap<String, ClusterNode> processedResourceClusterNodes = newConcurrentHashMap(256);
 

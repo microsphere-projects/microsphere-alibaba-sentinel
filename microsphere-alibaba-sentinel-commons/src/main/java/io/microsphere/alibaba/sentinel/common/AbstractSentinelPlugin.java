@@ -106,7 +106,7 @@ public abstract class AbstractSentinelPlugin implements SentinelPlugin {
     /**
      * Set whether this {@link SentinelPlugin Sentinel Plugin} enabled or not
      *
-     * @param enabled If enabled, set <code>true</code>
+     * @param enabled whether the plugin is enabled
      */
     @Override
     public void setEnabled(boolean enabled) {

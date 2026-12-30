@@ -49,7 +49,7 @@ public interface SentinelP6SpyConstants {
     String DEFAULT_ORIGIN = "Statement";
 
     /**
-     * The property name of the plugin of Sentinel x P6Spy enabled
+     * The property name of the plugin of Sentinel x P6Spy enabled : "microsphere.sentinel.p6spy.enabled"
      */
     @ConfigurationProperty(
             type = boolean.class,

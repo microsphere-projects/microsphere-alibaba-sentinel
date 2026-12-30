@@ -42,7 +42,7 @@ public interface SentinelPluginRepository {
      * Install the {@link SentinelPlugin Sentinel Plugin}
      *
      * @param plugin the {@link SentinelPlugin} to be installed
-     * @return if the {@link SentinelPlugin} is installed in the first time, return <code>true</code>, or <code>false</code>
+     * @return <code>true</code> if the {@link SentinelPlugin} is installed for the first time, otherwise <code>false</code>
      * @throws NullPointerException if the {@link SentinelPlugin} is null
      */
     boolean install(SentinelPlugin plugin) throws NullPointerException;
@@ -51,7 +51,7 @@ public interface SentinelPluginRepository {
      * Whether the {@link SentinelPlugin} is installed
      *
      * @param pluginName the name of {@link SentinelPlugin}
-     * @return if the {@link SentinelPlugin} is installed, return <code>true</code>, or <code>false</code>
+     * @return <code>true</code> if the {@link SentinelPlugin} is installed, otherwise <code>false</code>
      */
     boolean isInstalled(String pluginName);
 
