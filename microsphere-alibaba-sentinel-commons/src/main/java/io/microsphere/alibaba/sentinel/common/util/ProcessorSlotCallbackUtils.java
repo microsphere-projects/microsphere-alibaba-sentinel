@@ -26,6 +26,7 @@ import io.microsphere.util.Utils;
 import java.util.Collection;
 
 import static com.alibaba.csp.sentinel.slots.statistic.StatisticSlotCallbackRegistry.getEntryCallbacks;
+import static com.alibaba.csp.sentinel.slots.statistic.StatisticSlotCallbackRegistry.getExitCallbacks;
 import static io.microsphere.collection.Lists.ofList;
 import static io.microsphere.util.ClassUtils.getTypeName;
 
@@ -79,7 +80,7 @@ public abstract class ProcessorSlotCallbackUtils implements Utils {
     }
 
     public static <T extends ProcessorSlotExitCallback> T getExitCallback(Class<T> callbackClass) {
-        Collection<ProcessorSlotExitCallback> exitCallbacks = StatisticSlotCallbackRegistry.getExitCallbacks();
+        Collection<ProcessorSlotExitCallback> exitCallbacks = getExitCallbacks();
         for (ProcessorSlotExitCallback exitCallback : exitCallbacks) {
             if (callbackClass.isInstance(exitCallback)) {
                 return (T) exitCallback;
