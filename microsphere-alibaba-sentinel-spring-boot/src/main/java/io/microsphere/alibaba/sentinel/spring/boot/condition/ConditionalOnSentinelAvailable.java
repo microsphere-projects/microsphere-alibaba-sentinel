@@ -16,7 +16,6 @@
  */
 package io.microsphere.alibaba.sentinel.spring.boot.condition;
 
-import io.microsphere.alibaba.sentinel.spring.boot.autoconfigure.SentinelRedisAutoConfiguration;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnClass;
 
 import java.lang.annotation.Documented;
@@ -36,7 +35,7 @@ import static java.lang.annotation.RetentionPolicy.RUNTIME;
  * only if Sentinel is explicitly enabled and the Sentinel core classes are present on the classpath.
  * </p>
  *
- * <h3>Example Usage</h3>
+ * <h2>Example Usage</h2>
  * <pre>{@code
  * @Configuration
  * @ConditionalOnSentinelAvailable
@@ -46,7 +45,8 @@ import static java.lang.annotation.RetentionPolicy.RUNTIME;
  * }</pre>
  *
  * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
- * @see SentinelRedisAutoConfiguration
+ * @see ConditionalOnSentinelEnabled
+ * @see ConditionalOnClass
  * @since 1.0.0
  */
 @Retention(RUNTIME)

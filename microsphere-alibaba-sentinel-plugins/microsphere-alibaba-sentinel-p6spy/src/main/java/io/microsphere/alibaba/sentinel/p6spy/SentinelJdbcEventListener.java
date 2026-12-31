@@ -91,7 +91,7 @@ public class SentinelJdbcEventListener extends SimpleJdbcEventListener implement
 
     protected String getResourceName(StatementInformation statementInformation) {
         String resourceName = statementInformation.getSql();
-        logger.trace("Sentinel JDBC StatementInformation resource[name : '{}']", resourceName);
+        logger.trace("Sentinel JDBC StatementInformation resource[name: '{}']", resourceName);
         return resourceName;
     }
 
