@@ -247,7 +247,7 @@ public interface SentinelOperations {
             }
             Logger logger = getLogger(this.getClass());
             if (logger.isErrorEnabled()) {
-                logger.error("A callback '{}' of Sentinel context[name :'{}' , origin : '{}'] resource[name :'{}'] execution is failed", callback, contextName, origin, resourceName, e);
+                logger.error("The callback '{}' of Sentinel context[name: '{}', origin: '{}'] resource[name: '{}'] execution failed", callback, contextName, origin, resourceName, e);
             }
             throw e;
         } finally {

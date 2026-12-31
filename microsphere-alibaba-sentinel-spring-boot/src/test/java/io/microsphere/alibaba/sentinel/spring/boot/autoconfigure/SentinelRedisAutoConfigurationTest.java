@@ -37,7 +37,7 @@ import java.util.Set;
 class SentinelRedisAutoConfigurationTest extends AutoConfigurationTest<SentinelRedisAutoConfiguration> {
 
     @Test
-    void tesOntDisabledProperty() {
+    void testOnDisabledProperty() {
         assertDisabledProperty("microsphere.redis.interceptor.enabled=false",
                 Config.class, SentinelRedisCommandInterceptor.class);
     }
