@@ -22,6 +22,7 @@ import io.microsphere.alibaba.sentinel.common.SentinelOperations;
 import io.microsphere.alibaba.sentinel.common.SentinelPlugin;
 import io.microsphere.alibaba.sentinel.common.SentinelTemplate;
 import io.microsphere.annotation.Nonnull;
+import io.microsphere.annotation.Nullable;
 import io.microsphere.logging.Logger;
 import io.microsphere.spring.web.annotation.EnableWebExtension;
 import io.microsphere.spring.web.event.WebEndpointMappingsReadyEvent;
@@ -130,9 +131,9 @@ public class SentinelHandlerMethodInterceptor extends AbstractSentinelPlugin imp
      * Get the {@link SentinelContext} from {@link NativeWebRequest}
      *
      * @param request {@link NativeWebRequest}
-     * @return the {@link SentinelContext} if found
+     * @return the {@link SentinelContext} if found, otherwise {@code null}
      */
-    @Nonnull
+    @Nullable
     public static SentinelContext getSentinelContext(NativeWebRequest request) {
         return REQUEST.getAttribute(request, SENTINEL_CONTEXT_ATTRIBUTE_NAME);
     }

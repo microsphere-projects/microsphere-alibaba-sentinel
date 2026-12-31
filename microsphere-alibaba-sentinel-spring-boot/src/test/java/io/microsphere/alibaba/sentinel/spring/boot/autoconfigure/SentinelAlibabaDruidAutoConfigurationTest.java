@@ -35,7 +35,7 @@ import java.util.Set;
 class SentinelAlibabaDruidAutoConfigurationTest extends AutoConfigurationTest<SentinelAlibabaDruidAutoConfiguration> {
 
     @Test
-    void tesOnDisabledProperty() {
+    void testOnDisabledProperty() {
         assertDisabledProperty("microsphere.alibaba.druid.enabled=false",
                 Config.class, SentinelAlibabaDruidFilter.class);
     }

@@ -178,7 +178,7 @@ public abstract class AbstractSentinelPlugin implements SentinelPlugin {
                 ", origin='" + origin + '\'' +
                 ", resourceType=" + resourceType +
                 ", trafficType=" + trafficType +
-                ", autoRegisterMBean=" + autoInstalled +
+                ", autoInstalled=" + autoInstalled +
                 ", enabled=" + enabled +
                 '}';
     }

@@ -137,13 +137,13 @@ public class JMXSentinelPluginRepository implements SentinelPluginRepository, Pr
         return new ObjectName(name);
     }
 
-    protected <R> R doInMBeanServer(String pluginName, ThrowableBiFunction<MBeanServer, ObjectName, R> consumer) {
+    protected <R> R doInMBeanServer(String pluginName, ThrowableBiFunction<MBeanServer, ObjectName, R> function) {
         MBeanServer mBeanServer = getPlatformMBeanServer();
         return execute(() -> {
             ObjectName objectName = newObjectName(pluginName);
             R result = null;
             synchronized (delegate) {
-                result = consumer.apply(mBeanServer, objectName);
+                result = function.apply(mBeanServer, objectName);
             }
             return result;
         });
