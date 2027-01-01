@@ -96,7 +96,7 @@ public abstract class AbstractSentinelPlugin implements SentinelPlugin {
     /**
      * Is this {@link SentinelPlugin Sentinel Plugin} enabled ?
      *
-     * @return If enabled, return <code>true</code>
+     * @return {@code true} if enabled
      */
     @Override
     public boolean isEnabled() {
@@ -164,7 +164,7 @@ public abstract class AbstractSentinelPlugin implements SentinelPlugin {
     /**
      * Is this {@link SentinelPlugin Sentinel Plugin} auto-installed?
      *
-     * @return If auto-installed, return <code>true</code>
+     * @return {@code true} if auto-installed
      */
     public boolean isAutoInstalled() {
         return this.autoInstalled;

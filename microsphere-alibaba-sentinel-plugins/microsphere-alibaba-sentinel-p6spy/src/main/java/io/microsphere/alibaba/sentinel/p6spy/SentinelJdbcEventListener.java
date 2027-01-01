@@ -99,8 +99,8 @@ public class SentinelJdbcEventListener extends SimpleJdbcEventListener implement
      * Determine whether the specified {@link StatementInformation} is eligible
      *
      * @param statementInformation the {@link StatementInformation} to check
-     * @return <code>true</code> if the {@link StatementInformation} is a {@link PreparedStatementInformation},
-     * otherwise <code>false</code>
+     * @return {@code true} if the {@link StatementInformation} is a {@link PreparedStatementInformation},
+     * otherwise {@code false}
      */
     protected boolean isEligibleStatement(StatementInformation statementInformation) {
         return statementInformation instanceof PreparedStatementInformation;
