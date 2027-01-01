@@ -92,7 +92,11 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 /**
- * Test cases for SentinelContext class
+ * Test cases for {@link SentinelContext}
+ *
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
+ * @see SentinelContext
+ * @since 1.0.0
  */
 @ExtendWith(MockitoExtension.class)
 public class SentinelContextTest {

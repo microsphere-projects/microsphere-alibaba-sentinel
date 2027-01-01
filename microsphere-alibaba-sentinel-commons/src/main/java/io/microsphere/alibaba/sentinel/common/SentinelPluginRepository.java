@@ -42,7 +42,7 @@ public interface SentinelPluginRepository {
      * Install the {@link SentinelPlugin Sentinel Plugin}
      *
      * @param plugin the {@link SentinelPlugin} to be installed
-     * @return <code>true</code> if the {@link SentinelPlugin} is installed for the first time, otherwise <code>false</code>
+     * @return {@code true} if the {@link SentinelPlugin} is installed for the first time, otherwise {@code false}
      * @throws NullPointerException if the {@link SentinelPlugin} is null
      */
     boolean install(SentinelPlugin plugin) throws NullPointerException;
@@ -51,7 +51,7 @@ public interface SentinelPluginRepository {
      * Whether the {@link SentinelPlugin} is installed
      *
      * @param pluginName the name of {@link SentinelPlugin}
-     * @return <code>true</code> if the {@link SentinelPlugin} is installed, otherwise <code>false</code>
+     * @return {@code true} if the {@link SentinelPlugin} is installed, otherwise {@code false}
      */
     boolean isInstalled(String pluginName);
 
@@ -59,7 +59,7 @@ public interface SentinelPluginRepository {
      * Get the {@link SentinelPlugin} by its name
      *
      * @param pluginName the name of {@link SentinelPlugin}
-     * @return the {@link SentinelPlugin} or <code>null</code> if not found
+     * @return the {@link SentinelPlugin} or {@code null} if not found
      */
     @Nullable
     SentinelPlugin get(String pluginName);
@@ -67,7 +67,7 @@ public interface SentinelPluginRepository {
     /**
      * Get all installed {@link SentinelPlugin Sentinel Plugins}
      *
-     * @return the installed {@link SentinelPlugin Sentinel Plugins}, never <code>null</code>
+     * @return the installed {@link SentinelPlugin Sentinel Plugins}, never {@code null}
      */
     @Nonnull
     Collection<SentinelPlugin> getAll();
@@ -76,7 +76,7 @@ public interface SentinelPluginRepository {
      * Uninstall the {@link SentinelPlugin}
      *
      * @param plugin the {@link SentinelPlugin} to be uninstalled
-     * @return if the {@link SentinelPlugin} is uninstalled, return <code>true</code>, or <code>false</code>
+     * @return {@code true} if the {@link SentinelPlugin} is uninstalled, otherwise {@code false}
      * @throws NullPointerException if the {@link SentinelPlugin} is null
      */
     default boolean uninstall(SentinelPlugin plugin) throws NullPointerException {
@@ -87,8 +87,8 @@ public interface SentinelPluginRepository {
      * Uninstall the {@link SentinelPlugin} by its name
      *
      * @param pluginName the name of {@link SentinelPlugin} to be uninstalled
-     * @return if the {@link SentinelPlugin} is uninstalled by its name, return <code>true</code>, or <code>false</code>
-     * @throws NullPointerException if the <code>pluginName</code> is null
+     * @return {@code true} if the {@link SentinelPlugin} is uninstalled by its name, otherwise {@code false}
+     * @throws NullPointerException if {@code pluginName} is {@code null}
      */
     boolean uninstall(String pluginName) throws NullPointerException;
 

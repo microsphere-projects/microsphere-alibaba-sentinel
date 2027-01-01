@@ -39,14 +39,14 @@ public interface SentinelPlugin {
     /**
      * Is this {@link SentinelPlugin Sentinel Plugin} auto-installed?
      *
-     * @return If auto-installed, return <code>true</code>
+     * @return {@code true} if auto-installed
      */
     boolean isAutoInstalled();
 
     /**
      * Determine whether the plugin is enabled
      *
-     * @return <code>true</code> if enabled, otherwise <code>false</code>
+     * @return {@code true} if enabled, otherwise {@code false}
      */
     default boolean isEnabled() {
         return isPluginEnabled(getName());
