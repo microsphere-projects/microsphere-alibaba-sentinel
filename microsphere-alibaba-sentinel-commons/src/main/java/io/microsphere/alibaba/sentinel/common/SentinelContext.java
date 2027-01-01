@@ -52,13 +52,13 @@ public class SentinelContext {
     private final Entry entry;
 
     /**
-     * The execution result, if <code>null</code>, it means the execution does not return any value.
+     * The execution result, if {@code null}, it means the execution does not return any value.
      */
     @Nullable
     private Object result;
 
     /**
-     * The optional {@link Throwable} instance, if <code>null</code>, it means the execution is successful.
+     * The optional {@link Throwable} instance, if {@code null}, it means the execution is successful.
      */
     @Nullable
     private Throwable failure;
@@ -135,7 +135,7 @@ public class SentinelContext {
     /**
      * Get the result of the execution.
      *
-     * @return <code>null</code> if the target callback does not return value or is failed
+     * @return the execution result, or {@code null} if the callback returns no value or fails
      */
     @Nullable
     public Object getResult() {
@@ -156,7 +156,7 @@ public class SentinelContext {
     /**
      * Get the failure of the execution.
      *
-     * @return <code>null</code> if the target callback executes successfully
+     * @return the execution failure, or {@code null} if the callback executes successfully
      */
     @Nullable
     public Throwable getFailure() {
@@ -180,7 +180,7 @@ public class SentinelContext {
      * Check whether the attribute exists by name.
      *
      * @param name the attribute name
-     * @return <code>true</code> if exists, otherwise <code>false</code>
+     * @return {@code true} if exists, otherwise {@code false}
      */
     public boolean hasAttribute(String name) {
         Map<String, Object> attributes = getOrCreateAttributes();
@@ -191,7 +191,7 @@ public class SentinelContext {
      * Get the attribute value by name.
      *
      * @param name the attribute name
-     * @return the attribute value if found, otherwise <code>null</code>
+     * @return the attribute value if found, otherwise {@code null}
      */
     public <T> T getAttribute(String name) {
         Map<String, Object> attributes = getOrCreateAttributes();
@@ -203,7 +203,7 @@ public class SentinelContext {
      *
      * @param name         the attribute name
      * @param defaultValue the default value of attribute
-     * @return the attribute value if found, otherwise <code>defaultValue</code>
+     * @return the attribute value if found, otherwise {@code defaultValue}
      */
     public <T> T getAttribute(String name, T defaultValue) {
         Map<String, Object> attributes = getOrCreateAttributes();
@@ -214,7 +214,7 @@ public class SentinelContext {
      * Remove the attribute by name.
      *
      * @param name the attribute name
-     * @return the attribute value if removed, otherwise <code>null</code>
+     * @return the attribute value if removed, otherwise {@code null}
      */
     public <T> T removeAttribute(String name) {
         Map<String, Object> attributes = getOrCreateAttributes();
@@ -282,7 +282,7 @@ public class SentinelContext {
     /**
      * Get the current {@link SentinelContext}
      *
-     * @return <code>null</code> if there is no {@link SentinelContext} associated with the current thread
+     * @return {@code null} if there is no {@link SentinelContext} associated with the current thread
      */
     @Nullable
     public static SentinelContext getContext() {
@@ -292,7 +292,7 @@ public class SentinelContext {
     /**
      * Set the current {@link SentinelContext}
      *
-     * @param context the {@link SentinelContext}, may be <code>null</code>
+     * @param context the {@link SentinelContext}, may be {@code null}
      */
     public static void setContext(@Nullable SentinelContext context) {
         contextHolder.set(context);
@@ -301,7 +301,7 @@ public class SentinelContext {
     /**
      * Remove and return the current {@link SentinelContext}
      *
-     * @return <code>null</code> if there is no {@link SentinelContext} associated with the current thread
+     * @return {@code null} if there is no {@link SentinelContext} associated with the current thread
      */
     @Nullable
     public static SentinelContext removeContext() {
@@ -313,7 +313,7 @@ public class SentinelContext {
     /**
      * Do something in the current {@link SentinelContext}
      *
-     * @param contextConsumer the {@link Consumer} of {@link SentinelContext}, must not be <code>null</code>
+     * @param contextConsumer the {@link Consumer} of {@link SentinelContext}, must not be {@code null}
      */
     public static void doInContext(@Nonnull Consumer<SentinelContext> contextConsumer) {
         doInContext(contextConsumer, false);
@@ -322,8 +322,8 @@ public class SentinelContext {
     /**
      * Do something in the current {@link SentinelContext}
      *
-     * @param contextConsumer the {@link Consumer} of {@link SentinelContext}, must not be <code>null</code>
-     * @param forRemoval      if <code>true</code>, remove the current {@link SentinelContext} before the
+     * @param contextConsumer the {@link Consumer} of {@link SentinelContext}, must not be {@code null}
+     * @param forRemoval      if {@code true}, remove the current {@link SentinelContext} before the
      *                        contextConsumer execution.
      */
     public static void doInContext(@Nonnull Consumer<SentinelContext> contextConsumer, boolean forRemoval) {

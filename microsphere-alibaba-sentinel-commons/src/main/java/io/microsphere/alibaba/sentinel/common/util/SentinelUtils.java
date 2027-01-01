@@ -133,11 +133,11 @@ public abstract class SentinelUtils {
      *
      * <p>The property is read on every invocation, so changing the Java System Property at runtime
      * changes the result for direct callers. A plugin that caches the value at construction time
-     * (for example one extending <code>AbstractSentinelPlugin</code>) will not observe later changes.
+     * (for example one extending {@code AbstractSentinelPlugin}) will not observe later changes.
      * The default is enabled when the property is absent.
      *
      * @param pluginName the name of plugin
-     * @return <code>true</code> by default, or <code>false</code> when the Java System Property (for example,
+     * @return {@code true} by default, or {@code false} when the Java System Property (for example,
      * "microsphere.sentinel.${pluginName}.enabled" = "false") is set to "false"
      */
     public static final boolean isPluginEnabled(String pluginName) {
@@ -171,7 +171,7 @@ public abstract class SentinelUtils {
     /**
      * Find the Sentinel Metrics Task {@link ScheduledExecutorService Executor} from {@link FlowRuleManager}
      *
-     * @return <code>null</code> if can't be found
+     * @return the Sentinel metrics task executor, or {@code null} if it cannot be found
      * @see FlowRuleManager#SCHEDULER
      */
     public static ScheduledExecutorService findSentinelMetricsTaskExecutor() {
